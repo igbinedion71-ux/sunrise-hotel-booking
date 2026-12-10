@@ -1,0 +1,47 @@
+{
+    "rooms": [
+        {
+            "room_number": 101,
+            "room_type": "Single",
+            "price_per_night": 65.0,
+            "is_available": true
+        },
+        {
+            "room_number": 102,
+            "room_type": "Double",
+            "price_per_night": 90.0,
+            "is_available": true
+        },
+        {
+            "room_number": 103,
+            "room_type": "Suite",
+            "price_per_night": 150.0,
+            "is_available": true
+        },
+        {
+            "room_number": 104,
+            "room_type": "Single",
+            "price_per_night": 65.0,
+            "is_available": true
+        },
+        {
+            "room_number": 105,
+            "room_type": "Double",
+            "price_per_night": 90.0,
+            "is_available": true
+        }
+    ],
+    "bookings": [
+        {
+            "booking_id": "BK-101",
+            "guest_name": "terry",
+            "contact": "0786544345",
+            "room_number": 101,
+            "room_type": "Single",
+            "check_in": "2026-12-10",
+            "nights": 5,
+            "total_cost": 325.0,
+            "status": "Cancelled"
+        }
+    ]
+}
